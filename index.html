@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#10251c" />
+    <title>LOST WORLD — Jungle Prototype</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="hud">
+        <div class="brand">LOST WORLD <span>JUNGLE PROTOTYPE</span></div>
+        <div class="stats">
+          <div><small>HEALTH</small><strong id="health">100</strong></div>
+          <div><small>POWER</small><strong id="power">100%</strong></div>
+          <div><small>STAMINA</small><strong id="stamina">100</strong></div>
+        </div>
+        <div id="hint">WASD move · Shift run · Space jump · Drag to look</div>
+      </div>
+      <div id="crosshair">+</div>
+      <div id="mobile-controls">
+        <div id="joystick"><div id="stick"></div></div>
+        <div class="actions"><button id="jump">JUMP</button><button id="run">RUN</button></div>
+      </div>
+      <div id="loading">Entering the jungle…</div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
