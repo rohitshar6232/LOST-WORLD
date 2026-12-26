@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+html, body, #app { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #10251c; font-family: Arial, sans-serif; }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+#hud { position: fixed; z-index: 2; top: 16px; left: 16px; right: 16px; color: #fff; pointer-events: none; text-shadow: 0 2px 5px #000; }
+.brand { font-size: 20px; font-weight: 900; letter-spacing: 3px; }
+.brand span { display: block; margin-top: 4px; font-size: 9px; letter-spacing: 2px; color: #b5d7a7; }
+.stats { display: flex; gap: 8px; margin-top: 14px; }
+.stats div { min-width: 72px; padding: 7px 10px; border: 1px solid #ffffff55; border-radius: 7px; background: #07150dcc; }
+.stats small { display: block; color: #b9d6b2; font-size: 9px; letter-spacing: 1px; }
+.stats strong { display: block; margin-top: 3px; font-size: 17px; }
+#hint { margin-top: 10px; color: #e2eddb; font-size: 11px; }
+#crosshair { position: fixed; z-index: 2; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #fff9; font-size: 20px; pointer-events: none; }
+#loading { position: fixed; z-index: 4; inset: 0; display: grid; place-items: center; color: white; background: #10251c; font-weight: bold; letter-spacing: 2px; transition: opacity .6s; }
+#mobile-controls { display: none; position: fixed; z-index: 3; inset: auto 0 22px; padding: 0 22px; align-items: end; justify-content: space-between; pointer-events: none; }
+#joystick { width: 116px; height: 116px; border: 2px solid #ffffff88; border-radius: 50%; background: #07150d66; pointer-events: auto; touch-action: none; display: grid; place-items: center; }
+#stick { width: 48px; height: 48px; border-radius: 50%; background: #d8e9d0bb; border: 2px solid #fff; }
+.actions { display: flex; gap: 10px; align-items: end; pointer-events: auto; }
+.actions button { width: 64px; height: 64px; border: 1px solid #fff9; border-radius: 50%; color: white; background: #183d2dcc; font-weight: bold; touch-action: none; }
+#run { width: 54px; height: 54px; background: #73551dcc; }
+@media (pointer: coarse), (max-width: 700px) {
+  #mobile-controls { display: flex; }
+  #hint { max-width: 230px; line-height: 1.4; }
+}
